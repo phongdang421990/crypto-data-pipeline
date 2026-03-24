@@ -1,0 +1,18 @@
+# bo qua moi trường ảo
+.venv/
+env/
+
+# bo qua toan bo du lieu cuc bo ( quy tac so 1 cua data pipeline)
+
+data/
+*.parquet
+*.csv
+*.zip
+*.db
+*.duckdb
+
+# Bo qua file rac cua Python va IDE
+__pycache__/
+*.py[cod]
+.vscode/
+.DS_Store
